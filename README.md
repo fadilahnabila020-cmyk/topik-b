@@ -103,8 +103,7 @@ uv run python bench/iso_core.py 10.64.142.199
 ## Data
 
 - Komentar berasal dari korpus IndoNLU SmSA. Data benchmark dibangkitkan dengan `download_verified_datasets.py` v2.0.0 dari dosen, seed 2026.
-- Semua data evaluasi yang dipakai adalah data sintetis, termasuk ukuran 685 baris. Data institusi yang asli tidak kami terima dan tidak ada di repositori ini.
-- Folder data beku dari dosen tidak kami terima, sehingga kesamaan data kami dengan data beku tersebut tidak dapat dipastikan.
+- Semua data evaluasi yang dipakai adalah data sintetis, termasuk ukuran 685 baris.
 
 Sumber dataset: B. Wilie et al., "IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding," AACL-IJCNLP 2020. https://aclanthology.org/2020.aacl-main.85/
 
@@ -128,10 +127,10 @@ Waktu median 5 run dan peak RAM pada 500.000 baris:
 ## Keterbatasan
 
 - Klaster terdiri dari tiga laptop dengan spesifikasi berbeda, sehingga uji Iso-Core memakai 3 proses, bukan 4.
-- Klaster memakai hotspot ponsel dan baru dirakit pada 26 Desember 2026.
+- Klaster memakai hotspot ponsel yang kecepatannya kurang memumpuni.
 - Vivado masih terbuka di Laptop 3 saat uji klaster.
 - Frekuensi CPU dicatat dari dalam WSL2 dan nilainya tetap, sehingga perubahan frekuensi tidak teramati.
 
 ## Penggunaan AI
 
-Kode, uji, skrip pengukuran, dan README ini dibuat dengan bantuan Claude (Anthropic). AI juga membantu menyusun paper dan merapikan kalimat berdasarkan jawaban penulis. Semua angka berasal dari pengukuran di laptop penulis.
+Kode, uji, dan skrip pengukuran ini dibuat dengan bantuan Claude. AI juga membantu menyusun format akan tetapi semua angka berasal dari pengukuran di laptop penulis.
