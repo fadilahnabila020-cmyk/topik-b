@@ -1,0 +1,10 @@
+ukuran,konfigurasi,median,mean,std,size
+10000,3 proses di 1 laptop,0.2458,0.2514,0.0179,5
+10000,3 proses di 3 laptop,1.3239,1.71,0.8574,5
+100000,3 proses di 1 laptop,1.5864,1.9551,0.8988,5
+100000,3 proses di 3 laptop,5.6953,7.1952,3.7016,5
+500000,3 proses di 1 laptop,7.9882,7.9605,0.4284,5
+500000,3 proses di 3 laptop,27.1489,27.4252,2.8913,5
+100000,1 proses di nabila,2.9343,3.0691,0.261,5
+100000,1 proses di dzikra,12.8393,12.7178,0.6646,5
+100000,1 proses di caca,9.1109,9.1061,0.4095,5
