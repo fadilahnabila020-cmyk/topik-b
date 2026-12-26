@@ -1,0 +1,27 @@
+{
+  "waktu_utc": "2026-12-26T09:23:50Z",
+  "cpu": "13th Gen Intel(R) Core(TM) i5-1335U",
+  "core_fisik": 6,
+  "core_logis": 12,
+  "ram_gb": 5.79,
+  "frekuensi_cpu_mhz": 2496.0,
+  "os": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "python": "3.12.3",
+  "gil_aktif": true,
+  "pustaka": {
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "sklearn": "1.10.0",
+    "dask": "2026.11.0",
+    "distributed": "2026.11.0",
+    "joblib": "1.6.0",
+    "psutil": "7.2.2",
+    "threadpoolctl": "3.8.0"
+  },
+  "thread_blas": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "catatan_manual": "Isi sendiri di README: mode daya laptop, status charger, ada/tidaknya thermal throttling."
+}

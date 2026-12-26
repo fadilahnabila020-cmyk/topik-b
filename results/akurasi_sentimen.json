@@ -1,0 +1,8 @@
+{
+  "metode": "TF-IDF (1-2 gram) + Logistic Regression",
+  "data_latih": "smsa_train.tsv",
+  "data_uji": "smsa_test.tsv",
+  "n_latih": 11000,
+  "n_uji": 500,
+  "akurasi_test": 0.81
+}

@@ -1,0 +1,79 @@
+{
+  "schema": 2,
+  "topik": "B",
+  "judul": "Pipeline ETL & Analisis Sentimen Paralel",
+  "dibuat_utc": "2026-12-26T07:49:46Z",
+  "script_version": "2.0.0",
+  "python": "3.12.3",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "pustaka": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "urllib": "stdlib"
+  },
+  "seed": 2026,
+  "sumber": [
+    "https://raw.githubusercontent.com/IndoNLP/indonlu/master/dataset/smsa_doc-sentiment-prosa/train_preprocess.tsv",
+    "https://raw.githubusercontent.com/IndoNLP/indonlu/master/dataset/smsa_doc-sentiment-prosa/valid_preprocess.tsv",
+    "https://raw.githubusercontent.com/IndoNLP/indonlu/master/dataset/smsa_doc-sentiment-prosa/test_preprocess.tsv"
+  ],
+  "sitasi": [
+    "B. Wilie et al., \"IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding,\" Proc. AACL-IJCNLP, 2020."
+  ],
+  "catatan": [
+    "Akurasi sentimen dievaluasi HANYA pada smsa_test.tsv asli.",
+    "Data benchmark berisi duplikat kalimat (sampling dengan pengembalian); jangan dipakai untuk melatih lalu menguji model."
+  ],
+  "files": {
+    "smsa_train.tsv": {
+      "sha256": "50f38ceed9b31521bf1581e126620532cc9b790712938159a2cdcf6906977a9b",
+      "bytes": 2186718,
+      "jenis": "asli",
+      "distribusi": "umum",
+      "keterangan": "IndoNLU SmSA split train (sumber: train_preprocess.tsv); berlabel"
+    },
+    "smsa_valid.tsv": {
+      "sha256": "6ab41ddc9d58a35086f05ebd2e209c74cb03d87d4f51d6abdfba674eafbefa74",
+      "bytes": 246974,
+      "jenis": "asli",
+      "distribusi": "umum",
+      "keterangan": "IndoNLU SmSA split valid (sumber: valid_preprocess.tsv); berlabel"
+    },
+    "smsa_test.tsv": {
+      "sha256": "4e8016daa8e4e1b193f2a28a79d3a7804dd4e3f926a3ab7e8a64264f5f416a6f",
+      "bytes": 75949,
+      "jenis": "asli",
+      "distribusi": "umum",
+      "keterangan": "IndoNLU SmSA split test (sumber: test_preprocess.tsv); berlabel"
+    },
+    "evaluasi_sintetis_685.csv": {
+      "sha256": "7468618771aa744d38cc15bf54ce257b73a549a5cc15c66b6e398d6f6d2b0519",
+      "bytes": 167010,
+      "jenis": "sintetis",
+      "distribusi": "umum",
+      "keterangan": "Tiruan struktur data evaluasi: skor acak + komentar dari pool SmSA. Bukan data institusi."
+    },
+    "evaluasi_benchmark_10000.csv": {
+      "sha256": "c2f40a3623fb4c03df48ada2aa3a6d4d62516b9befb1e2fa66f53ed1109c1288",
+      "bytes": 2261596,
+      "jenis": "sintetis",
+      "distribusi": "umum",
+      "keterangan": "10000 baris; komentar & label diambil acak (dengan pengembalian) dari train+valid SmSA. Hanya untuk uji performa, bukan evaluasi akurasi."
+    },
+    "evaluasi_benchmark_100000.csv": {
+      "sha256": "2d12eadffcf388c7bbffaa13b53a8165246f56d44000a4428c190d8f24e20b46",
+      "bytes": 22648978,
+      "jenis": "sintetis",
+      "distribusi": "umum",
+      "keterangan": "100000 baris; komentar & label diambil acak (dengan pengembalian) dari train+valid SmSA. Hanya untuk uji performa, bukan evaluasi akurasi."
+    },
+    "evaluasi_benchmark_500000.csv": {
+      "sha256": "45adff2bac1deff1ce0408fb4d6e1d66e1a4d81709c9f7bd6c7352a9a17dbeef",
+      "bytes": 113742462,
+      "jenis": "sintetis",
+      "distribusi": "umum",
+      "keterangan": "500000 baris; komentar & label diambil acak (dengan pengembalian) dari train+valid SmSA. Hanya untuk uji performa, bukan evaluasi akurasi."
+    }
+  },
+  "external_files": {}
+}

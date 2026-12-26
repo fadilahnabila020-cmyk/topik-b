@@ -1,0 +1,17 @@
+pendekatan,p,titik_impas_baris,keterangan
+joblib,1,,tidak mengungguli Pandas pada ukuran terbesar
+joblib,2,3513,antara 685 dan 10000 baris
+joblib,4,2436,antara 685 dan 10000 baris
+joblib,8,,lebih cepat di semua ukuran (<= 685)
+dask-threads,1,386950,antara 100000 dan 500000 baris
+dask-threads,2,340034,antara 100000 dan 500000 baris
+dask-threads,4,398737,antara 100000 dan 500000 baris
+dask-threads,8,484587,antara 100000 dan 500000 baris
+dask-processes,1,,tidak mengungguli Pandas pada ukuran terbesar
+dask-processes,2,359885,antara 100000 dan 500000 baris
+dask-processes,4,411993,antara 100000 dan 500000 baris
+dask-processes,8,,tidak mengungguli Pandas pada ukuran terbesar
+dask-distributed,1,,tidak mengungguli Pandas pada ukuran terbesar
+dask-distributed,2,14267,antara 10000 dan 100000 baris
+dask-distributed,4,11620,antara 10000 dan 100000 baris
+dask-distributed,8,5290,antara 685 dan 10000 baris

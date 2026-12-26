@@ -1,0 +1,9 @@
+__pycache__/
+*.py[oc]
+.pytest_cache/
+.venv
+build/
+dist/
+*.egg-info
+*.tar.gz
+results/model_sentimen.joblib
